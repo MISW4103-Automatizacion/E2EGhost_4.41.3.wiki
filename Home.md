@@ -5,6 +5,7 @@
 | Gerardo Castro tamayo        |
 | Milton César Gómez Truviño   |
 
+[Ir al repositorio](https://github.com/MISW4103-Automatizacion/E2EGhost_4.41.3)
 
 ## Pros y Contras Herramienta Cypress
 | Pros                                                                                                | Contras                                                                                            |
