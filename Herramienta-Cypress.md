@@ -1,0 +1,7 @@
+| Pros                                                                                                | Contras                                                                                            |
+| --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Instrucciones estándar para las pruebas.                                                            | La ejecución de las pruebas toma mucho tiempo                                                      |
+| Los reportes contienen la evidencia de imágenes y video.                                            | Consume altos recursos de máquina en la elaboración de los reportes                                |
+| Fácil instalación                                                                                   | Se puede alterar la prueba con el uso del mouse sobre la página durante la ejecución de la prueba. |
+| Tiene la opción de ver en el navegador la ejecución de la prueba o de ejecutarla sin visualización. |                                                                                                    |
+| Lleva el registro de todas los pas ejecutadas y los errores que se generan en cada paso             |                                                                                                    |
