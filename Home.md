@@ -15,7 +15,7 @@
 | Lleva el registro de todos los pasos que se ejecutan con las pruebas.          |                                                                                                    |
 | Permite la ejecución de un conjunto de pruebas o de una prueba individual.                          | |
 | Permite el uso de código JavaScript nativo, lo que extiende la iteración de las pruebas con las aplicaciones Web. | |
-| Se puede personalizar el tiempo implícito para la configuración de elementos en el Dom. ||
+| Se puede personalizar el tiempo implícito para la configuración de elementos en el DOM. ||
 
 ## Pros y Contras Herramienta Kraken
 | Pros                                                                                                                                  | Contras                                                                                                                                 |
