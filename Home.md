@@ -20,7 +20,7 @@
 ## Pros y Contras Herramienta Kraken
 | Pros                                                                                                                                  | Contras                                                                                                                                 |
 | ------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| El uso de Gherkin para la elaboración de las pruebas permite que el tester o cualquier observador entienda los pasos de la ejecución. | La ejecución de las pruebas toma mucho tiempo ya que se produce en tiempo real de uso.                                                  |
+| El uso de Gherkin para la elaboración de las pruebas permite que el tester o cualquier observador entienda los pasos de la ejecución (documentación técnica viva). | La ejecución de las pruebas toma mucho tiempo ya que se produce en tiempo real de uso. |
 | Se puede observar en tiempo real la ejecución de las pruebas.            | Consume altos recursos de máquina en la elaboración de los reportes|
 | Genera capturas de pantalla de cada paso de la ejecución de las pruebas.  | Durante la ejecución de las pruebas, toma el control total de la máquina y no permite revisar el detalle del código que está revisando. |
 |  Permite el test de varias pruebas simultáneas, siempre y cuando se cuente con recursos de máquina suficientes para soportar su ejecución.    | No genera un informe conjunto de todas las pruebas que se ejecutan y se debe ir a cada uno de los informes.                             |
