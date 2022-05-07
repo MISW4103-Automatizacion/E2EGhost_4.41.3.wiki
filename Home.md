@@ -9,7 +9,7 @@
 ## Pros y Contras Herramienta Cypress
 | Pros                                                                                                | Contras                                                                                            |
 | --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Instrucciones estándar para las pruebas.                                                            | La ejecución de las pruebas toma mucho tiempo ya que ejecuta cada uno de los pasos sobre el navegador.    |
+| La herramienta cuenta con suficiente documentación en el sitio Web oficial para su implementación.    | La ejecución de las pruebas toma mucho tiempo ya que ejecuta cada uno de los pasos sobre el navegador.    |
 | Los reportes contienen la evidencia de imágenes y video.                                            | Consume altos recursos de máquina en la elaboración de los reportes, principalmente por la elaboración del video.                  |
 | Fácil instalación.                                                                                   | Se pueden alterar los resultados de los tests con el uso del mouse sobre la página durante la ejecución de la prueba. |
 | Tiene la opción de ver en el navegador la ejecución de la prueba o de ejecutarla sin visualización. |                                                                                                    |
