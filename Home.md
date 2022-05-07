@@ -25,5 +25,5 @@
 | Se puede observar en tiempo real la ejecución de las pruebas.            | Durante la ejecución de las pruebas, toma el control total de la máquina y no permite ninguna otra tarea en el ordenador. |
 | Genera capturas de pantalla en cada paso de la ejecución de las pruebas.  | No genera un informe conjunto de todas las pruebas que se ejecutan y se debe ir a cada uno de los informes. |
 |  Permite ejecutar varias pruebas simultáneamente, siempre y cuando se cuente con recursos de máquina suficientes para soportar la carga.    | Las carpetas de los informes no tienen la identificación de cada prueba. |
-|    Genera un informe por prueba ejecutada.            | No permite la ejecución de pruebas individuales sino del conjunto total de pruebas. Esto dificulta las revisiones de escenarios puntuales en los casos en los que hay múltiples escenarios.  |
+|    Genera un informe por prueba ejecutada.            | No permite la ejecución de pruebas individuales sino del conjunto total de pruebas. Esto dificulta las revisiones de escenarios puntuales cuando se tiene grandes volúmenes de pruebas.  |
 | |  Se pueden alterar los resultados de los tests con el uso del mouse sobre la página durante la ejecución de la prueba.|
