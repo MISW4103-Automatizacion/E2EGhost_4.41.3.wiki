@@ -16,7 +16,7 @@
 | Permite la ejecución de un conjunto de pruebas o de una prueba individual.                          | |
 | Permite el uso de código JavaScript nativo, lo que extiende la iteración de las pruebas con las aplicaciones Web. | |
 | Se puede personalizar el tiempo implícito para la configuración de elementos en el DOM. ||
-| Cypress cuenta con una herramienta online para ver los resultados de ejecución. | | 
+| Cypress cuenta con una herramienta online para ver los resultados de ejecución de las pruebas. | | 
 
 ## Pros y Contras Herramienta Kraken
 | Pros                                                                                                                                  | Contras                                                                                                                                 |
