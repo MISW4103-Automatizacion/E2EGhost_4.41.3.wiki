@@ -21,10 +21,9 @@
 ## Pros y Contras Herramienta Kraken
 | Pros                                                                                                                                  | Contras                                                                                                                                 |
 | ------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| El uso de Gherkin para la elaboración de las pruebas permite que el tester o cualquier observador entienda los pasos de la ejecución (documentación técnica viva). | La ejecución de las pruebas toma mucho tiempo ya que se produce en tiempo real de uso. |
-| Se puede observar en tiempo real la ejecución de las pruebas.            | Consume altos recursos de máquina en la elaboración de los reportes|
-| Genera capturas de pantalla en cada paso de la ejecución de las pruebas.  | Durante la ejecución de las pruebas, toma el control total de la máquina y no permite revisar el detalle del código que está revisando. |
-|  Permite ejecutar varias pruebas simultáneamente, siempre y cuando se cuente con recursos de máquina suficientes para soportar la carga.    | No genera un informe conjunto de todas las pruebas que se ejecutan y se debe ir a cada uno de los informes.                             |
-|    Genera un informe por prueba ejecutada.            | Las carpetas de los informes no tienen la identificación |
-|                                         | No permite la ejecución de pruebas individuales sino del conjunto total de pruebas. Esto dificulta las revisiones de escenarios puntuales en los casos en los que hay múltiples escenarios.                  |
+| El uso de Gherkin para la elaboración de las pruebas permite que el tester o cualquier observador entienda los pasos de la ejecución (documentación técnica viva). | Consume altos recursos de máquina en la elaboración de los reportes|
+| Se puede observar en tiempo real la ejecución de las pruebas.            | Durante la ejecución de las pruebas, toma el control total de la máquina y no permite revisar el detalle del código que está revisando. |
+| Genera capturas de pantalla en cada paso de la ejecución de las pruebas.  | No genera un informe conjunto de todas las pruebas que se ejecutan y se debe ir a cada uno de los informes. |
+|  Permite ejecutar varias pruebas simultáneamente, siempre y cuando se cuente con recursos de máquina suficientes para soportar la carga.    | Las carpetas de los informes no tienen la identificación. |
+|    Genera un informe por prueba ejecutada.            | No permite la ejecución de pruebas individuales sino del conjunto total de pruebas. Esto dificulta las revisiones de escenarios puntuales en los casos en los que hay múltiples escenarios.  |
 | |  Se pueden alterar los resultados de los tests con el uso del mouse sobre la página durante la ejecución de la prueba.|
